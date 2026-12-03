@@ -6,17 +6,17 @@
   <title>Shanker Lal Malav | राजकीय वरिष्ठ अध्यापक — शैक्षणिक परिचय</title>
 
   <!-- SEO & Open Graph Metadata -->
-  <meta name="description" content="Shanker Lal Malav — राजकीय वरिष्ठ अध्यापक (Government Senior Teacher), राजकीय उच्च माध्यमिक विद्यालय, त्रिवेणी चौक, हिण्डोली, बूंदी, राजस्थान। 22+ वर्षों का शिक्षण अनुभव एवं शैक्षणिक परिचय।" />
+  <meta name="description" content="Shanker Lal Malav — राजकीय वरिष्ठ अध्यापक (Government Senior Teacher), राजकीय उच्च माध्यमिक विद्यालय, त्रिवेणी चौक, हिण्डोली, जिला बूंदी, राजस्थान। 22+ वर्षों का शिक्षण अनुभव एवं शैक्षणिक परिचय।" />
   <meta name="keywords" content="Shanker Lal Malav, राजकीय वरिष्ठ अध्यापक, Government Senior Teacher, Hindoli, Bundi, Rajasthan, Academic Portfolio" />
   <meta name="author" content="Shanker Lal Malav" />
   <meta name="theme-color" content="#143328" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Shanker Lal Malav | राजकीय वरिष्ठ अध्यापक — शैक्षणिक परिचय" />
-  <meta property="og:description" content="राजकीय वरिष्ठ अध्यापक, राजकीय उच्च माध्यमिक विद्यालय, त्रिवेणी चौक, हिण्डोली (बूंदी, राजस्थान) — 22+ वर्षों का समर्पित शिक्षण अनुभव।" />
+  <meta property="og:description" content="राजकीय वरिष्ठ अध्यापक, राजकीय उच्च माध्यमिक विद्यालय, त्रिवेणी चौक, हिण्डोली, जिला बूंदी, राजस्थान — 22+ वर्षों का समर्पित शिक्षण अनुभव।" />
   <meta property="og:locale" content="hi_IN" />
 
-  <!-- Google Fonts: Cormorant Garamond, Playfair Display & Noto Sans Devanagari -->
+  <!-- Google Fonts: Playfair Display, Cormorant Garamond & Noto Sans Devanagari -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Sans+Devanagari:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
@@ -26,40 +26,34 @@
        1. DESIGN TOKENS & CSS CUSTOM PROPERTIES
        ========================================================================== */
     :root {
-      /* Core Palette */
+      /* Core Editorial Palette */
       --forest-deep: #143328;
       --forest-mid: #1D4536;
-      --forest-soft: rgba(20, 51, 40, 0.06);
-
       --ivory-canvas: #F8F5EE;
       --ivory-elevated: #FCFBF8;
-      --ivory-translucent: rgba(248, 245, 238, 0.9);
-
+      --ivory-glass: rgba(248, 245, 238, 0.94);
       --gold-antique: #B08D57;
       --gold-soft: #C7A770;
-      --gold-hairline: rgba(176, 141, 87, 0.32);
-
-      --charcoal-primary: #1E2220;
+      --gold-hairline: rgba(176, 141, 87, 0.35);
+      --charcoal-primary: #1C1C1C;
       --charcoal-muted: #4A524E;
-      --charcoal-light: #6B736E;
-
-      --beige-border: #EAE3D2;
-      --beige-panel: #EFE9DC;
-      --beige-band: #F2EDE2;
+      --beige-mat: #EDE6D8;
+      --beige-band: #F1ECE1;
+      --beige-border: #E2DAC8;
 
       /* Typography */
       --font-serif-display: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
       --font-serif-editorial: 'Cormorant Garamond', Georgia, serif;
       --font-hindi: 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
 
-      /* Layout & Motion */
+      /* Layout & Elevation */
       --header-height: 76px;
-      --container-max: 1180px;
-      --radius-sm: 6px;
-      --radius-md: 12px;
+      --container-max: 1160px;
+      --radius-sm: 4px;
+      --radius-md: 8px;
       --shadow-subtle: 0 10px 30px rgba(20, 51, 40, 0.05);
-      --shadow-elevated: 0 20px 44px rgba(20, 51, 40, 0.09);
-      --transition-smooth: 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+      --shadow-elevated: 0 18px 42px rgba(20, 51, 40, 0.09);
+      --transition-smooth: 0.38s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     /* ==========================================================================
@@ -74,9 +68,10 @@
     html {
       scroll-behavior: smooth;
       font-size: 16px;
+      overflow-x: hidden;
+      background-color: var(--ivory-canvas);
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
-      background-color: var(--ivory-canvas);
     }
 
     body {
@@ -85,6 +80,7 @@
       color: var(--charcoal-primary);
       line-height: 1.88;
       overflow-x: hidden;
+      width: 100%;
     }
 
     body.menu-open {
@@ -114,7 +110,7 @@
       border-radius: 3px;
     }
 
-    /* Skip Link for Accessibility */
+    /* Accessibility Skip Link */
     .skip-link {
       position: absolute;
       top: -100px;
@@ -133,7 +129,7 @@
     }
 
     /* ==========================================================================
-       3. LAYOUT UTILITIES & TYPOGRAPHY HIERARCHY
+       3. CONTAINER & EDITORIAL TYPOGRAPHY
        ========================================================================== */
     .container {
       width: 100%;
@@ -147,32 +143,39 @@
     }
 
     .section-pad {
-      padding-block: clamp(4.5rem, 8.5vw, 7.5rem);
+      padding-block: clamp(4.25rem, 8vw, 7rem);
     }
 
     .eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 0.75rem;
-      font-family: var(--font-hindi);
-      font-size: 0.82rem;
-      font-weight: 500;
-      letter-spacing: 0.08em;
+      gap: 0.7rem;
+      font-family: var(--font-serif-editorial);
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
       color: var(--gold-antique);
-      margin-bottom: 1rem;
+      margin-bottom: 0.95rem;
+    }
+
+    .eyebrow .eyebrow-hi {
+      font-family: var(--font-hindi);
+      font-weight: 500;
+      letter-spacing: 0.04em;
     }
 
     .eyebrow::before {
       content: '';
       display: inline-block;
-      width: 28px;
+      width: 26px;
       height: 1px;
       background-color: var(--gold-antique);
     }
 
     .section-heading {
       font-family: var(--font-serif-display);
-      font-size: clamp(2rem, 3.6vw, 2.85rem);
+      font-size: clamp(1.95rem, 3.5vw, 2.75rem);
       font-weight: 600;
       line-height: 1.25;
       color: var(--forest-deep);
@@ -181,7 +184,7 @@
 
     .section-heading .hindi-bracket {
       font-family: var(--font-hindi);
-      font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+      font-size: clamp(1.2rem, 2.1vw, 1.55rem);
       font-weight: 500;
       color: var(--charcoal-muted);
       margin-left: 0.35rem;
@@ -200,12 +203,12 @@
       display: flex;
       align-items: center;
       gap: 0.75rem;
-      margin-block: 1.5rem;
+      margin-block: 1.35rem;
     }
 
     .heritage-divider span {
       height: 1px;
-      width: 56px;
+      width: 52px;
       background: var(--gold-hairline);
     }
 
@@ -218,15 +221,15 @@
     }
 
     /* ==========================================================================
-       4. SCROLL PROGRESS BAR & EDITORIAL HEADER / NAVIGATION
+       4. SCROLL PROGRESS BAR & STICKY GLASS-IVORY HEADER
        ========================================================================== */
     #scroll-progress {
       position: fixed;
       top: 0;
       left: 0;
-      height: 2px;
+      height: 2.5px;
       width: 0%;
-      background: linear-gradient(90deg, var(--gold-antique), var(--gold-soft));
+      background-color: var(--gold-antique);
       z-index: 1200;
       transition: width 0.08s linear;
     }
@@ -236,16 +239,15 @@
       top: 0;
       z-index: 1000;
       height: var(--header-height);
-      background-color: var(--ivory-translucent);
+      background-color: var(--ivory-glass);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--beige-border);
-      transition: box-shadow 0.3s ease, background-color 0.3s ease;
+      transition: box-shadow 0.3s ease;
     }
 
     .site-header.scrolled {
       box-shadow: 0 6px 24px rgba(20, 51, 40, 0.06);
-      background-color: rgba(248, 245, 238, 0.96);
     }
 
     .header-inner {
@@ -253,20 +255,19 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 1.5rem;
+      gap: 1.25rem;
     }
 
-    /* Brand Signature */
     .brand-link {
       display: inline-flex;
       align-items: center;
-      gap: 0.75rem;
-      padding-block: 0.35rem;
+      gap: 0.7rem;
+      padding-block: 0.3rem;
     }
 
     .brand-name {
       font-family: var(--font-serif-display);
-      font-size: 1.28rem;
+      font-size: 1.26rem;
       font-weight: 600;
       color: var(--forest-deep);
       letter-spacing: 0.02em;
@@ -285,7 +286,6 @@
       font-size: 0.78rem;
       font-weight: 500;
       color: var(--charcoal-muted);
-      letter-spacing: 0.02em;
       white-space: nowrap;
     }
 
@@ -293,12 +293,12 @@
     .desktop-nav {
       display: flex;
       align-items: center;
-      gap: clamp(1rem, 2vw, 2rem);
+      gap: clamp(0.85rem, 1.8vw, 1.75rem);
     }
 
     .nav-link {
       position: relative;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 500;
       color: var(--charcoal-muted);
       padding-block: 0.45rem;
@@ -308,16 +308,15 @@
 
     .nav-link .nav-en {
       font-family: var(--font-serif-editorial);
-      font-size: 1.02rem;
+      font-size: 1rem;
       font-weight: 600;
-      letter-spacing: 0.01em;
     }
 
     .nav-link .nav-hi {
       font-family: var(--font-hindi);
-      font-size: 0.76rem;
-      opacity: 0.85;
-      margin-left: 0.2rem;
+      font-size: 0.75rem;
+      opacity: 0.88;
+      margin-left: 0.18rem;
     }
 
     .nav-link::after {
@@ -344,7 +343,7 @@
       transform-origin: left;
     }
 
-    /* Mobile Hamburger Button */
+    /* Mobile Menu Toggle */
     .menu-toggle {
       display: none;
       width: 44px;
@@ -382,7 +381,7 @@
       transform: translateY(-6.5px) rotate(-45deg);
     }
 
-    /* Mobile Drawer Navigation */
+    /* Mobile Drawer */
     .mobile-drawer {
       position: fixed;
       inset: var(--header-height) 0 0 0;
@@ -391,11 +390,11 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      padding: 2.25rem clamp(1.5rem, 6vw, 2.5rem) 2.5rem;
+      padding: 2rem clamp(1.5rem, 6vw, 2.5rem) 2.5rem;
       transform: translateY(-100%);
       opacity: 0;
       pointer-events: none;
-      transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.32s ease;
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
       border-top: 1px solid var(--beige-border);
     }
 
@@ -416,7 +415,7 @@
       display: flex;
       align-items: baseline;
       justify-content: space-between;
-      padding: 1rem 0.25rem;
+      padding: 0.95rem 0.25rem;
       border-bottom: 1px solid var(--beige-border);
       color: var(--forest-deep);
       transition: color 0.2s ease, padding-left 0.2s ease;
@@ -425,71 +424,62 @@
     .mobile-nav-link:hover,
     .mobile-nav-link.active {
       color: var(--gold-antique);
-      padding-left: 0.45rem;
+      padding-left: 0.4rem;
     }
 
     .mobile-nav-link .en {
       font-family: var(--font-serif-display);
-      font-size: 1.4rem;
+      font-size: 1.35rem;
       font-weight: 500;
     }
 
     .mobile-nav-link .hi {
       font-family: var(--font-hindi);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       color: var(--charcoal-muted);
     }
 
     .mobile-drawer-footer {
-      padding-top: 1.5rem;
+      padding-top: 1.25rem;
       border-top: 1px solid var(--gold-hairline);
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       color: var(--charcoal-muted);
     }
 
     /* ==========================================================================
-       5. HERO SECTION (#home)
+       5. HERO SECTION (#home) — STRICTLY CENTERED SYMMETRICAL 3:4 PORTRAIT
        ========================================================================== */
     .hero-section {
       position: relative;
       min-height: calc(100vh - var(--header-height));
       display: flex;
       align-items: center;
-      padding-block: clamp(3rem, 6vw, 5.25rem);
-      overflow: hidden;
+      padding-block: clamp(2.75rem, 5.5vw, 4.75rem);
       background:
-        radial-gradient(circle at 82% 28%, rgba(176, 141, 87, 0.08) 0%, transparent 48%),
-        radial-gradient(circle at 12% 78%, rgba(20, 51, 40, 0.04) 0%, transparent 45%),
+        radial-gradient(circle at 80% 25%, rgba(176, 141, 87, 0.07) 0%, transparent 48%),
+        radial-gradient(circle at 15% 80%, rgba(20, 51, 40, 0.04) 0%, transparent 45%),
         var(--ivory-canvas);
     }
 
-    /* Subtle Architectural Corner Hairlines */
-    .hero-frame-accent {
-      position: absolute;
-      inset: 1.5rem;
-      border: 1px solid rgba(176, 141, 87, 0.16);
-      pointer-events: none;
-      border-radius: 4px;
-    }
-
+    /* Desktop (> 960px): 2-Column Asymmetric Editorial Grid */
     .hero-grid {
-      position: relative;
-      z-index: 2;
+      width: 100%;
       display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 4rem;
       align-items: center;
-      gap: clamp(2.5rem, 5vw, 5rem);
     }
 
     .hero-content {
-      max-width: 600px;
+      width: 100%;
+      max-width: 620px;
     }
 
     .hero-title {
       font-family: var(--font-serif-display);
-      font-size: clamp(2.55rem, 5.2vw, 4.15rem);
+      font-size: clamp(2.45rem, 5vw, 4rem);
       font-weight: 600;
-      line-height: 1.1;
+      line-height: 1.12;
       color: var(--forest-deep);
       letter-spacing: -0.015em;
       margin-bottom: 0.85rem;
@@ -499,113 +489,107 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 0.65rem 1rem;
-      margin-bottom: 1.75rem;
+      gap: 0.5rem 0.9rem;
+      margin-bottom: 1.65rem;
     }
 
     .hero-designation-hi {
       font-family: var(--font-hindi);
-      font-size: clamp(1.15rem, 1.8vw, 1.38rem);
+      font-size: clamp(1.15rem, 1.75vw, 1.36rem);
       font-weight: 600;
       color: var(--forest-mid);
     }
 
     .hero-designation-sub {
       font-family: var(--font-serif-editorial);
-      font-size: 1.05rem;
-      font-weight: 500;
+      font-size: 1.08rem;
+      font-weight: 600;
       color: var(--charcoal-muted);
-      padding-left: 1rem;
+      padding-left: 0.9rem;
       border-left: 1px solid var(--gold-antique);
     }
 
     .hero-tagline {
-      position: relative;
       font-family: var(--font-hindi);
-      font-size: clamp(1.02rem, 1.45vw, 1.16rem);
+      font-size: clamp(1.02rem, 1.4vw, 1.15rem);
       line-height: 1.9;
       color: var(--charcoal-primary);
-      padding-left: 1.35rem;
+      padding-left: 1.25rem;
       border-left: 2px solid var(--gold-antique);
-      margin-bottom: 2.25rem;
-    }
-
-    /* Editorial Stat Strip */
-    .hero-stats {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: stretch;
-      gap: 1.5rem 2.25rem;
-      padding-block: 1.35rem;
-      border-top: 1px solid var(--beige-border);
-      border-bottom: 1px solid var(--beige-border);
       margin-bottom: 2rem;
     }
 
-    .hero-stat-item {
+    /* Highlight Strip: 22+ Years & Institution */
+    .hero-highlight-box {
+      background-color: var(--ivory-elevated);
+      border: 1px solid var(--beige-border);
+      border-left: 3px solid var(--forest-deep);
+      border-radius: var(--radius-sm);
+      padding: 1.1rem 1.35rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .hero-highlight-top {
       display: flex;
-      flex-direction: column;
-      gap: 0.2rem;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.45rem 0.75rem;
+      margin-bottom: 0.35rem;
     }
 
-    .hero-stat-divider {
-      width: 1px;
-      background-color: var(--gold-hairline);
-      align-self: stretch;
-    }
-
-    .hero-stat-value {
-      font-family: var(--font-serif-display);
-      font-size: 1.65rem;
+    .highlight-exp-hi {
+      font-family: var(--font-hindi);
+      font-size: 1.05rem;
       font-weight: 600;
-      line-height: 1.2;
       color: var(--forest-deep);
     }
 
-    .hero-stat-value.hindi-val {
-      font-family: var(--font-hindi);
-      font-size: 1.22rem;
+    .highlight-exp-en {
+      font-family: var(--font-serif-editorial);
+      font-size: 0.98rem;
       font-weight: 600;
-      padding-top: 0.25rem;
+      color: var(--gold-antique);
     }
 
-    .hero-stat-label {
-      font-size: 0.84rem;
+    .hero-highlight-inst {
+      font-family: var(--font-hindi);
+      font-size: 0.92rem;
       color: var(--charcoal-muted);
+      line-height: 1.65;
     }
 
-    /* Clean Functional Anchor Link */
     .hero-scroll-link {
       display: inline-flex;
       align-items: center;
-      gap: 0.65rem;
+      gap: 0.6rem;
       font-family: var(--font-hindi);
       font-size: 0.94rem;
       font-weight: 500;
       color: var(--forest-deep);
-      padding: 0.65rem 0;
+      padding-block: 0.45rem;
       border-bottom: 1px solid var(--gold-antique);
-      transition: color 0.25s ease, gap 0.25s ease, border-color 0.25s ease;
+      transition: color 0.25s ease, gap 0.25s ease;
     }
 
     .hero-scroll-link:hover {
       color: var(--gold-antique);
-      gap: 0.95rem;
+      gap: 0.9rem;
     }
 
-    /* Right Column: Architectural Arch Portrait Slot */
+    /* Right Column: Strictly Symmetrical, Dead-Center 3:4 Rectangular Portrait */
     .hero-visual {
       display: flex;
       justify-content: center;
       align-items: center;
-      position: relative;
-      animation: portraitEntrance 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      width: 100%;
+      animation: portraitEntrance 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
     @keyframes portraitEntrance {
       from {
         opacity: 0;
-        transform: translateY(22px);
+        transform: translateY(18px);
       }
       to {
         opacity: 1;
@@ -613,163 +597,93 @@
       }
     }
 
-    .arch-stage {
-      position: relative;
+    .portrait-outer {
       width: 100%;
-      max-width: 420px;
-      padding-bottom: 14px;
-    }
-
-    /* Offset Antique-Gold Architectural Arch Outline */
-    .arch-outline {
-      position: absolute;
-      inset: -12px -12px 24px 12px;
+      max-width: 360px;
+      aspect-ratio: 3 / 4;
+      margin: 0 auto;
+      padding: 10px;
+      background-color: var(--beige-mat);
       border: 1px solid var(--gold-antique);
-      border-radius: 220px 220px 12px 12px;
-      opacity: 0.55;
-      pointer-events: none;
+      box-shadow: 0 18px 40px rgba(20, 51, 40, 0.08);
+      box-sizing: border-box;
     }
 
-    /* Primary Arched Backdrop Frame */
-    .arch-frame {
-      position: relative;
+    .portrait-inner {
       width: 100%;
-      aspect-ratio: 4 / 5;
-      border-radius: 220px 220px 12px 12px;
-      background:
-        radial-gradient(circle at 50% 34%, rgba(199, 167, 112, 0.16) 0%, transparent 62%),
-        linear-gradient(180deg, #1A3F32 0%, #143328 68%, #0F271E 100%);
-      border: 1px solid rgba(199, 167, 112, 0.38);
-      box-shadow: 0 24px 52px rgba(20, 51, 40, 0.16);
+      height: 100%;
       overflow: hidden;
+      border: 1px solid rgba(20, 51, 40, 0.15);
+      background-color: var(--ivory-canvas);
+      position: relative;
       display: flex;
-      align-items: flex-end;
+      align-items: center;
       justify-content: center;
     }
 
-    /* Ultra-subtle inner hairline arch inside the dark green frame */
-    .arch-frame::before {
-      content: '';
-      position: absolute;
-      inset: 12px;
-      border: 1px solid rgba(199, 167, 112, 0.24);
-      border-radius: 208px 208px 6px 6px;
-      pointer-events: none;
-      z-index: 1;
-    }
-
-    /* Transparent PNG Portrait Image */
     .hero-portrait-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
       position: relative;
       z-index: 2;
-      width: 94%;
-      height: 94%;
-      background: transparent;
-      object-fit: contain;
-      object-position: bottom center;
-      filter: drop-shadow(0 18px 28px rgba(20, 51, 40, 0.22));
       transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    .arch-stage:hover .hero-portrait-img {
-      transform: translateY(-4px);
+    .portrait-outer:hover .hero-portrait-img {
+      transform: scale(1.015);
     }
 
-    /* Graceful Museum-Grade Monogram Fallback (Displayed only if portrait.png is not yet placed) */
+    /* Centered Typographic Monogram Fallback ('SLM') behind/on error */
     .portrait-fallback {
-      position: relative;
-      z-index: 2;
-      width: 100%;
-      height: 100%;
-      display: none;
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 2.5rem 2rem;
-      color: var(--ivory-elevated);
+      padding: 1.5rem;
+      background-color: var(--ivory-canvas);
+      color: var(--forest-deep);
     }
 
-    .portrait-fallback.visible {
-      display: flex;
-    }
-
-    .fallback-crest {
-      width: 118px;
-      height: 118px;
+    .fallback-monogram-ring {
+      width: 104px;
+      height: 104px;
       border-radius: 50%;
-      border: 1px solid rgba(199, 167, 112, 0.55);
+      border: 1px solid var(--gold-antique);
+      background-color: var(--ivory-elevated);
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 1.6rem;
-      position: relative;
-    }
-
-    .fallback-crest::before {
-      content: '';
-      position: absolute;
-      inset: 6px;
-      border-radius: 50%;
-      border: 1px dashed rgba(199, 167, 112, 0.35);
+      margin-bottom: 1.25rem;
     }
 
     .fallback-monogram {
       font-family: var(--font-serif-display);
       font-size: 1.65rem;
-      font-weight: 500;
-      letter-spacing: 0.14em;
-      color: var(--gold-soft);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--forest-deep);
     }
 
     .fallback-name {
       font-family: var(--font-serif-display);
-      font-size: 1.45rem;
-      font-weight: 500;
-      color: var(--ivory-elevated);
-      margin-bottom: 0.35rem;
+      font-size: 1.32rem;
+      font-weight: 600;
+      color: var(--forest-deep);
+      margin-bottom: 0.25rem;
     }
 
     .fallback-role {
       font-family: var(--font-hindi);
-      font-size: 0.96rem;
-      color: var(--gold-soft);
-      margin-bottom: 1rem;
-    }
-
-    .fallback-divider {
-      width: 44px;
-      height: 1px;
-      background-color: rgba(199, 167, 112, 0.45);
-      margin-bottom: 1rem;
-    }
-
-    .fallback-meta {
-      font-family: var(--font-hindi);
-      font-size: 0.84rem;
-      color: rgba(248, 245, 238, 0.78);
-      letter-spacing: 0.03em;
-    }
-
-    .fallback-note {
-      position: absolute;
-      bottom: 1.6rem;
-      font-family: var(--font-serif-editorial);
-      font-size: 0.82rem;
-      font-style: italic;
-      color: rgba(199, 167, 112, 0.65);
-      letter-spacing: 0.04em;
-    }
-
-    /* Subtle Pedestal Base beneath Arch */
-    .arch-pedestal {
-      height: 10px;
-      width: 92%;
-      margin-inline: auto;
-      background-color: var(--beige-panel);
-      border: 1px solid var(--beige-border);
-      border-top: none;
-      border-radius: 0 0 8px 8px;
+      font-size: 0.9rem;
+      color: var(--gold-antique);
+      font-weight: 500;
     }
 
     /* ==========================================================================
@@ -783,12 +697,12 @@
     .about-grid {
       display: grid;
       grid-template-columns: 0.85fr 1.15fr;
-      gap: clamp(2.5rem, 5vw, 5.25rem);
+      gap: clamp(2.25rem, 5vw, 5rem);
       align-items: start;
     }
 
     .about-summary-card {
-      margin-top: 2rem;
+      margin-top: 1.75rem;
       background-color: var(--ivory-elevated);
       border: 1px solid var(--beige-border);
       border-radius: var(--radius-md);
@@ -833,12 +747,12 @@
     .about-prose-stack {
       display: flex;
       flex-direction: column;
-      gap: 1.45rem;
-      padding-top: 0.5rem;
+      gap: 1.4rem;
+      padding-top: 0.35rem;
     }
 
     .about-lead {
-      font-size: clamp(1.08rem, 1.35vw, 1.18rem);
+      font-size: clamp(1.06rem, 1.3vw, 1.16rem);
       font-weight: 500;
       color: var(--forest-deep);
       line-height: 1.9;
@@ -855,11 +769,11 @@
 
     .section-header-block {
       max-width: 720px;
-      margin-bottom: clamp(2.5rem, 4.5vw, 3.5rem);
+      margin-bottom: clamp(2.25rem, 4.5vw, 3.25rem);
     }
 
     .section-subtitle {
-      margin-top: 0.9rem;
+      margin-top: 0.85rem;
       font-size: 1rem;
       color: var(--charcoal-muted);
       line-height: 1.85;
@@ -876,13 +790,12 @@
       background-color: var(--ivory-elevated);
       border: 1px solid var(--beige-border);
       border-radius: var(--radius-md);
-      padding: clamp(1.75rem, 3vw, 2.35rem);
+      padding: clamp(1.75rem, 3vw, 2.25rem);
       box-shadow: var(--shadow-subtle);
       overflow: hidden;
       transition: transform var(--transition-smooth), box-shadow var(--transition-smooth), border-color var(--transition-smooth);
     }
 
-    /* Expanding Antique Gold Top Hairline */
     .edu-card::before {
       content: '';
       position: absolute;
@@ -908,12 +821,12 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 1.4rem;
+      margin-bottom: 1.35rem;
     }
 
     .edu-icon-ring {
-      width: 52px;
-      height: 52px;
+      width: 50px;
+      height: 50px;
       border-radius: 50%;
       border: 1px solid var(--gold-hairline);
       background-color: var(--ivory-canvas);
@@ -932,15 +845,15 @@
 
     .edu-ordinal {
       font-family: var(--font-serif-editorial);
-      font-size: 1.5rem;
+      font-size: 1.45rem;
       font-weight: 600;
-      color: rgba(176, 141, 87, 0.55);
+      color: rgba(176, 141, 87, 0.6);
       line-height: 1;
     }
 
     .edu-title {
       font-family: var(--font-hindi);
-      font-size: clamp(1.18rem, 1.6vw, 1.32rem);
+      font-size: clamp(1.16rem, 1.55vw, 1.3rem);
       font-weight: 600;
       color: var(--forest-deep);
       margin-bottom: 0.3rem;
@@ -952,7 +865,7 @@
       font-weight: 600;
       font-style: italic;
       color: var(--gold-antique);
-      margin-bottom: 0.95rem;
+      margin-bottom: 0.9rem;
     }
 
     .edu-desc {
@@ -974,18 +887,17 @@
       color: var(--ivory-elevated);
       border-radius: var(--radius-md);
       border: 1px solid rgba(199, 167, 112, 0.38);
-      padding: clamp(2rem, 4.5vw, 3.75rem);
-      box-shadow: 0 24px 56px rgba(20, 51, 40, 0.14);
+      padding: clamp(2rem, 4.5vw, 3.5rem);
+      box-shadow: 0 22px 50px rgba(20, 51, 40, 0.13);
       overflow: hidden;
     }
 
-    /* Subtle inner architectural border */
     .exp-feature-card::before {
       content: '';
       position: absolute;
-      inset: 14px;
+      inset: 12px;
       border: 1px solid rgba(199, 167, 112, 0.2);
-      border-radius: 6px;
+      border-radius: 4px;
       pointer-events: none;
     }
 
@@ -1001,7 +913,7 @@
     .exp-years-block {
       display: flex;
       flex-direction: column;
-      gap: 1.15rem;
+      gap: 1.1rem;
     }
 
     .exp-number-row {
@@ -1013,7 +925,7 @@
 
     .exp-big-num {
       font-family: var(--font-serif-display);
-      font-size: clamp(3.6rem, 6.5vw, 5.2rem);
+      font-size: clamp(3.5rem, 6.2vw, 5rem);
       font-weight: 600;
       line-height: 1;
       color: var(--gold-soft);
@@ -1022,14 +934,14 @@
 
     .exp-years-label {
       font-family: var(--font-hindi);
-      font-size: clamp(1.1rem, 1.6vw, 1.28rem);
+      font-size: clamp(1.1rem, 1.55vw, 1.26rem);
       font-weight: 500;
       color: var(--ivory-elevated);
     }
 
     .exp-subhead {
       font-family: var(--font-hindi);
-      font-size: 1.12rem;
+      font-size: 1.1rem;
       font-weight: 600;
       color: var(--gold-soft);
       display: inline-flex;
@@ -1043,33 +955,29 @@
       color: rgba(248, 245, 238, 0.88);
     }
 
-    /* Structured Institutional Panel */
+    /* Institutional Timeline / Detail Panel */
     .institution-panel {
       background-color: rgba(252, 251, 248, 0.05);
       border: 1px solid rgba(199, 167, 112, 0.3);
       border-radius: var(--radius-md);
-      padding: clamp(1.5rem, 3vw, 2.25rem);
+      padding: clamp(1.5rem, 3vw, 2.2rem);
       display: flex;
       flex-direction: column;
-      gap: 1.35rem;
+      gap: 1.3rem;
     }
 
     .inst-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      font-size: 0.82rem;
-      font-weight: 500;
-      letter-spacing: 0.08em;
+      font-size: 0.84rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
       color: var(--gold-soft);
-      text-transform: uppercase;
     }
 
     .inst-row {
       display: flex;
       align-items: flex-start;
       gap: 0.95rem;
-      padding-bottom: 1.15rem;
+      padding-bottom: 1.1rem;
       border-bottom: 1px solid rgba(199, 167, 112, 0.18);
     }
 
@@ -1098,7 +1006,7 @@
     }
 
     .inst-value-hi {
-      font-size: 1.05rem;
+      font-size: 1.04rem;
       font-weight: 600;
       color: var(--ivory-elevated);
       line-height: 1.65;
@@ -1122,17 +1030,16 @@
 
     .philosophy-quote-box {
       max-width: 820px;
-      margin: 0 auto clamp(3rem, 5.5vw, 4.25rem);
+      margin: 0 auto clamp(2.75rem, 5vw, 4rem);
       text-align: center;
       padding: 2rem clamp(1.25rem, 4vw, 2.75rem);
       border-top: 1px solid var(--gold-hairline);
       border-bottom: 1px solid var(--gold-hairline);
-      position: relative;
     }
 
     .quote-mark {
       font-family: var(--font-serif-display);
-      font-size: 3.4rem;
+      font-size: 3.3rem;
       line-height: 0.6;
       color: var(--gold-antique);
       opacity: 0.65;
@@ -1142,7 +1049,7 @@
 
     .philosophy-quote-text {
       font-family: var(--font-hindi);
-      font-size: clamp(1.12rem, 1.85vw, 1.38rem);
+      font-size: clamp(1.1rem, 1.8vw, 1.35rem);
       font-weight: 500;
       line-height: 1.9;
       color: var(--forest-deep);
@@ -1151,14 +1058,14 @@
     .pillars-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: clamp(1.5rem, 3vw, 2.5rem);
+      gap: clamp(1.4rem, 3vw, 2.25rem);
     }
 
     .pillar-card {
       background-color: var(--ivory-elevated);
       border: 1px solid var(--beige-border);
       border-radius: var(--radius-md);
-      padding: clamp(1.75rem, 3vw, 2.35rem);
+      padding: clamp(1.75rem, 3vw, 2.25rem);
       transition: border-color 0.3s ease, box-shadow 0.3s ease;
     }
 
@@ -1171,15 +1078,15 @@
       display: flex;
       align-items: center;
       gap: 0.85rem;
-      margin-bottom: 1rem;
+      margin-bottom: 0.95rem;
     }
 
     .pillar-num {
       font-family: var(--font-hindi);
-      font-size: 1rem;
+      font-size: 0.98rem;
       font-weight: 600;
       color: var(--gold-antique);
-      padding: 0.25rem 0.65rem;
+      padding: 0.22rem 0.65rem;
       border: 1px solid var(--gold-hairline);
       border-radius: 999px;
       background-color: var(--ivory-canvas);
@@ -1188,7 +1095,7 @@
 
     .pillar-title {
       font-family: var(--font-hindi);
-      font-size: 1.15rem;
+      font-size: 1.14rem;
       font-weight: 600;
       color: var(--forest-deep);
     }
@@ -1206,7 +1113,7 @@
       background-color: var(--forest-deep);
       color: var(--ivory-elevated);
       border-top: 2px solid var(--gold-antique);
-      padding-top: clamp(3.5rem, 6vw, 4.75rem);
+      padding-top: clamp(3.25rem, 5.5vw, 4.5rem);
       padding-bottom: 2.25rem;
     }
 
@@ -1223,7 +1130,7 @@
       display: flex;
       align-items: center;
       gap: 0.85rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.35rem;
     }
 
     .footer-ornament span {
@@ -1234,7 +1141,7 @@
 
     .footer-name {
       font-family: var(--font-serif-display);
-      font-size: clamp(1.65rem, 2.8vw, 2.1rem);
+      font-size: clamp(1.6rem, 2.7vw, 2.05rem);
       font-weight: 600;
       color: var(--ivory-elevated);
       letter-spacing: 0.02em;
@@ -1245,20 +1152,20 @@
       font-family: var(--font-hindi);
       font-size: 0.95rem;
       color: var(--gold-soft);
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.4rem;
     }
 
     .footer-quote {
       font-family: var(--font-hindi);
       font-size: 0.98rem;
       line-height: 1.88;
-      color: rgba(248, 245, 238, 0.85);
-      margin-bottom: 2.5rem;
+      color: rgba(248, 245, 238, 0.86);
+      margin-bottom: 2.25rem;
     }
 
     .footer-bottom {
       width: 100%;
-      padding-top: 1.5rem;
+      padding-top: 1.4rem;
       border-top: 1px solid rgba(199, 167, 112, 0.2);
       display: flex;
       align-items: center;
@@ -1266,7 +1173,7 @@
       flex-wrap: wrap;
       gap: 1rem;
       font-size: 0.84rem;
-      color: rgba(248, 245, 238, 0.7);
+      color: rgba(248, 245, 238, 0.72);
     }
 
     .back-to-top {
@@ -1286,13 +1193,13 @@
     }
 
     /* ==========================================================================
-       11. SCROLL REVEAL ANIMATIONS
+       11. SUBTLE SCROLL REVEAL ANIMATIONS
        ========================================================================== */
     .reveal {
       opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
-                  transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translateY(18px);
+      transition: opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .reveal.is-visible {
@@ -1322,11 +1229,6 @@
        12. RESPONSIVE BREAKPOINTS
        ========================================================================== */
     @media (max-width: 1024px) {
-      .hero-grid {
-        grid-template-columns: 1fr 0.9fr;
-        gap: 2.5rem;
-      }
-
       .about-grid,
       .exp-grid {
         grid-template-columns: 1fr;
@@ -1337,7 +1239,8 @@
       }
     }
 
-    @media (max-width: 900px) {
+    /* Tablet & Mobile (<= 960px): Single-column centered layout */
+    @media (max-width: 960px) {
       .desktop-nav {
         display: none;
       }
@@ -1348,28 +1251,56 @@
 
       .hero-section {
         min-height: auto;
-        padding-block: 3rem 4rem;
-      }
-
-      .hero-frame-accent {
-        inset: 0.75rem;
+        padding-block: 2.75rem 3.75rem;
       }
 
       .hero-grid {
-        grid-template-columns: 1fr;
-        gap: 3rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2.5rem;
       }
 
       .hero-visual {
         order: -1;
-      }
-
-      .arch-stage {
-        max-width: 320px;
+        margin: 0 auto;
+        width: 100%;
+        display: flex;
+        justify-content: center;
       }
 
       .hero-content {
-        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        max-width: 640px;
+      }
+
+      .eyebrow {
+        justify-content: center;
+      }
+
+      .hero-designation {
+        justify-content: center;
+      }
+
+      .hero-tagline {
+        padding-left: 0;
+        border-left: none;
+        padding-top: 1rem;
+        border-top: 1.5px solid var(--gold-antique);
+      }
+
+      .hero-highlight-box {
+        text-align: center;
+        border-left: 1px solid var(--beige-border);
+        border-top: 3px solid var(--forest-deep);
+        width: 100%;
+      }
+
+      .hero-highlight-top {
+        justify-content: center;
       }
     }
 
@@ -1390,19 +1321,15 @@
         width: 100%;
       }
 
-      .hero-stat-divider {
-        display: none;
-      }
-
       .footer-bottom {
         flex-direction: column;
         text-align: center;
       }
     }
 
-    @media (max-width: 420px) {
-      .arch-stage {
-        max-width: 270px;
+    @media (max-width: 480px) {
+      .portrait-outer {
+        max-width: 290px;
       }
 
       .exp-feature-card::before {
@@ -1415,7 +1342,7 @@
   <!-- Accessibility Skip Link -->
   <a href="#main-content" class="skip-link">मुख्य सामग्री पर जाएँ</a>
 
-  <!-- Top 2px Antique Gold Scroll Progress Bar -->
+  <!-- Top Scroll Progress Bar -->
   <div id="scroll-progress" aria-hidden="true"></div>
 
   <!-- ========================================================================
@@ -1423,9 +1350,8 @@
        ======================================================================== -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <!-- Brand Signature -->
       <a href="#home" class="brand-link" aria-label="Shanker Lal Malav — मुखपृष्ठ">
-        <span class="brand-name">S. L. Malav</span>
+        <span class="brand-name">Shanker Lal Malav</span>
         <span class="brand-sep" aria-hidden="true"></span>
         <span class="brand-role">राजकीय वरिष्ठ अध्यापक</span>
       </a>
@@ -1436,20 +1362,20 @@
           <span class="nav-en">Home</span> <span class="nav-hi">(मुखपृष्ठ)</span>
         </a>
         <a href="#about" class="nav-link" data-section="about">
-          <span class="nav-en">About Me</span> <span class="nav-hi">(परिचय)</span>
+          <span class="nav-en">About Me</span> <span class="nav-hi">(मेरा परिचय)</span>
         </a>
         <a href="#education" class="nav-link" data-section="education">
-          <span class="nav-en">Education</span> <span class="nav-hi">(योग्यताएँ)</span>
+          <span class="nav-en">Education</span> <span class="nav-hi">(शैक्षणिक योग्यताएँ)</span>
         </a>
         <a href="#experience" class="nav-link" data-section="experience">
-          <span class="nav-en">Experience</span> <span class="nav-hi">(अनुभव)</span>
+          <span class="nav-en">Experience</span> <span class="nav-hi">(शिक्षण अनुभव)</span>
         </a>
         <a href="#philosophy" class="nav-link" data-section="philosophy">
-          <span class="nav-en">Philosophy</span> <span class="nav-hi">(दर्शन)</span>
+          <span class="nav-en">My Philosophy</span> <span class="nav-hi">(मेरा शिक्षण दर्शन)</span>
         </a>
       </nav>
 
-      <!-- Mobile Hamburger Button -->
+      <!-- Mobile Hamburger Toggle -->
       <button
         type="button"
         class="menu-toggle"
@@ -1495,7 +1421,7 @@
         </li>
         <li>
           <a href="#philosophy" class="mobile-nav-link" data-section="philosophy">
-            <span class="en">Philosophy</span>
+            <span class="en">My Philosophy</span>
             <span class="hi">मेरा शिक्षण दर्शन</span>
           </a>
         </li>
@@ -1514,68 +1440,60 @@
 
     <!-- 1. HERO SECTION (#home) -->
     <section id="home" class="hero-section" aria-label="मुखपृष्ठ">
-      <div class="hero-frame-accent" aria-hidden="true"></div>
-
       <div class="container hero-grid">
-        <!-- Left Column: Editorial Identity -->
+        <!-- Left Column: Identity & Professional Summary -->
         <div class="hero-content">
-          <div class="eyebrow">शैक्षणिक एवं व्यावसायिक परिचय</div>
+          <div class="eyebrow">
+            ACADEMIC PORTFOLIO &bull; <span class="eyebrow-hi">शैक्षणिक परिचय</span>
+          </div>
 
           <h1 class="hero-title">Shanker Lal Malav</h1>
 
           <div class="hero-designation">
             <span class="hero-designation-hi">राजकीय वरिष्ठ अध्यापक</span>
-            <span class="hero-designation-sub">Government Senior Teacher &bull; बूंदी, राजस्थान</span>
+            <span class="hero-designation-sub">Government Senior Teacher</span>
           </div>
 
           <p class="hero-tagline">
-            “ज्ञान, अनुशासन और संवेदनशील मार्गदर्शन के माध्यम से विद्यार्थियों में विवेक और आत्मविश्वास का निर्माण।”
+            “ज्ञान, अनुशासन और संस्कारों के माध्यम से भावी पीढ़ी के निर्माण के प्रति समर्पित।”
           </p>
 
-          <div class="hero-stats" aria-label="मुख्य व्यावसायिक विवरण">
-            <div class="hero-stat-item">
-              <span class="hero-stat-value">22+ वर्ष</span>
-              <span class="hero-stat-label">शिक्षण अनुभव (Teaching Experience)</span>
+          <div class="hero-highlight-box" aria-label="मुख्य अनुभव एवं संस्थान">
+            <div class="hero-highlight-top">
+              <span class="highlight-exp-hi">22+ वर्षों का शिक्षण अनुभव</span>
+              <span class="highlight-exp-en">(22+ Years of Teaching Experience)</span>
             </div>
-            <div class="hero-stat-divider" aria-hidden="true"></div>
-            <div class="hero-stat-item">
-              <span class="hero-stat-value hindi-val">राजकीय शिक्षा सेवा</span>
-              <span class="hero-stat-label">हिण्डोली, बूंदी, राजस्थान</span>
+            <div class="hero-highlight-inst">
+              राजकीय उच्च माध्यमिक विद्यालय, त्रिवेणी चौक, हिण्डोली, बूंदी (राजस्थान)
             </div>
           </div>
 
           <a href="#about" class="hero-scroll-link">
-            <span>परिचय पढ़ें</span>
+            <span>विस्तृत परिचय देखें</span>
             <span aria-hidden="true">&darr;</span>
           </a>
         </div>
 
-        <!-- Right Column: Transparent PNG Portrait Slot in Indian Architectural Arch -->
+        <!-- Right Column: Strictly Symmetrical, Dead-Center 3:4 Rectangular Portrait -->
         <div class="hero-visual">
-          <div class="arch-stage">
-            <div class="arch-outline" aria-hidden="true"></div>
-            <div class="arch-frame">
-              <!-- Transparent PNG Portrait (preserves original appearance & transparency) -->
+          <div class="portrait-outer">
+            <div class="portrait-inner">
               <img
                 id="hero-portrait"
                 src="portrait.png"
-                alt="Shanker Lal Malav — राजकीय वरिष्ठ अध्यापक"
+                alt="Shanker Lal Malav - राजकीय वरिष्ठ अध्यापक"
                 class="hero-portrait-img"
               />
 
-              <!-- Dignified Architectural Monogram Emblem (shown gracefully only if portrait.png is absent) -->
-              <div id="portrait-fallback" class="portrait-fallback" aria-label="Shanker Lal Malav मोनोग्राम">
-                <div class="fallback-crest">
-                  <span class="fallback-monogram">S &middot; L &middot; M</span>
+              <!-- Centered Typographic Monogram Fallback ('SLM') -->
+              <div id="portrait-fallback" class="portrait-fallback" aria-label="SLM मोनोग्राम">
+                <div class="fallback-monogram-ring">
+                  <span class="fallback-monogram">SLM</span>
                 </div>
                 <div class="fallback-name">Shanker Lal Malav</div>
                 <div class="fallback-role">राजकीय वरिष्ठ अध्यापक</div>
-                <div class="fallback-divider" aria-hidden="true"></div>
-                <div class="fallback-meta">22+ वर्ष &bull; राजकीय शिक्षा सेवा</div>
-                <div class="fallback-note">portrait.png ready</div>
               </div>
             </div>
-            <div class="arch-pedestal" aria-hidden="true"></div>
           </div>
         </div>
       </div>
@@ -1584,9 +1502,8 @@
     <!-- 2. ABOUT ME SECTION (#about) -->
     <section id="about" class="about-section section-pad" aria-labelledby="about-heading">
       <div class="container about-grid">
-        <!-- Left Editorial Column -->
         <div class="reveal">
-          <div class="eyebrow">01 — परिचय</div>
+          <div class="eyebrow">01 &bull; <span class="eyebrow-hi">परिचय</span></div>
           <h2 id="about-heading" class="section-heading">
             About Me <span class="hindi-bracket">(मेरा परिचय)</span>
           </h2>
@@ -1612,25 +1529,24 @@
                 <span class="summary-val">22+ वर्ष</span>
               </li>
               <li class="summary-item">
-                <span class="summary-key">क्षेत्र</span>
-                <span class="summary-val">बूंदी, राजस्थान, भारत</span>
+                <span class="summary-key">जिला एवं राज्य</span>
+                <span class="summary-val">बूंदी, राजस्थान</span>
               </li>
             </ul>
           </aside>
         </div>
 
-        <!-- Right Hindi Prose Column -->
         <div class="about-prose-stack reveal reveal-delay-1">
           <p class="hindi-prose about-lead">
-            शिक्षा मेरे लिए केवल एक व्यावसायिक दायित्व नहीं, बल्कि समाज के बौद्धिक और नैतिक निर्माण का एक पवित्र माध्यम है। विगत बाईस से अधिक वर्षों से राजकीय शिक्षा सेवा में कार्यरत रहते हुए मैंने शिक्षण को निरंतर संवाद, धैर्य और आत्मीय मार्गदर्शन की प्रक्रिया के रूप में जिया है।
+            शिक्षण मेरे जीवन का केवल एक दायित्व नहीं, अपितु समाज के बौद्धिक, नैतिक और चारित्रिक निर्माण के प्रति एक आजीवन समर्पण है। बाईस से अधिक वर्षों के निरंतर शिक्षण अनुभव के साथ मैंने शिक्षा को विद्यार्थियों के सर्वांगीण विकास और विवेकपूर्ण चिंतन का सशक्त माध्यम माना है।
           </p>
 
           <p class="hindi-prose">
-            मेरी शैक्षणिक यात्रा विज्ञान (भौतिकी, रसायन विज्ञान एवं जीव विज्ञान), हिंदी तथा भूगोल जैसे विविध और समृद्ध अनुशासनों से होकर गुज़री है। विज्ञान की तार्किक दृष्टि, हिंदी की भाषिक संवेदनशीलता और भूगोल के व्यापक परिवेशीय बोध ने मुझे विषयों को केवल पाठ्यक्रम तक सीमित न रखकर, उन्हें सरल, स्पष्ट और जीवनोपयोगी दृष्टिकोण से समझाने की क्षमता प्रदान की है।
+            मेरी शैक्षणिक पृष्ठभूमि विज्ञान (भौतिकी, रसायन विज्ञान एवं जीव विज्ञान), हिंदी तथा भूगोल जैसे विविध विषयों के समन्वय से समृद्ध हुई है। विज्ञान की तार्किक दृष्टि, हिंदी भाषा की साहित्यिक संवेदनशीलता और भूगोल के व्यापक परिवेशीय बोध ने मुझे विषयों की मूल अवधारणाओं को सरल, स्पष्ट और व्यावहारिक रूप में प्रस्तुत करने की सामर्थ्य प्रदान की है।
           </p>
 
           <p class="hindi-prose">
-            मेरा निरंतर प्रयास रहता है कि कक्षा में ऐसा शांत, अनुशासित और प्रेरक वातावरण निर्मित हो, जहाँ प्रत्येक विद्यार्थी बिना किसी संकोच के प्रश्न पूछ सके, विषय की मूल अवधारणाओं को गहराई से समझ सके और ज्ञान के साथ-साथ जीवन के आवश्यक मूल्यों को भी आत्मसात कर सके।
+            मेरा सतत प्रयास रहता है कि कक्षा में अनुशासन, सम्मान और जिज्ञासा का संतुलित वातावरण बना रहे, जिससे प्रत्येक विद्यार्थी आत्मविश्वास के साथ ज्ञान अर्जित करे और जीवन के हर क्षेत्र में उत्तरदायी नागरिक के रूप में आगे बढ़े।
           </p>
         </div>
       </div>
@@ -1640,21 +1556,20 @@
     <section id="education" class="education-section section-pad" aria-labelledby="education-heading">
       <div class="container">
         <div class="section-header-block reveal">
-          <div class="eyebrow">02 — शैक्षणिक पृष्ठभूमि</div>
+          <div class="eyebrow">02 &bull; <span class="eyebrow-hi">शैक्षणिक योग्यताएँ</span></div>
           <h2 id="education-heading" class="section-heading">
             Education <span class="hindi-bracket">(शैक्षणिक योग्यताएँ)</span>
           </h2>
           <p class="section-subtitle">
-            विज्ञान, भाषा, भूगोल और शिक्षण-शास्त्र के समन्वित अध्ययन पर आधारित सुदृढ़ शैक्षणिक आधार।
+            विज्ञान, भाषा, भूगोल और शिक्षण-शास्त्र के विधिवत अध्ययन पर आधारित सुदृढ़ शैक्षणिक आधार।
           </p>
         </div>
 
         <div class="edu-grid">
-          <!-- Qualification 1: B.Sc. (PCB) -->
+          <!-- 1. स्नातक – B.Sc. (PCB) -->
           <article class="edu-card reveal reveal-delay-1">
             <div class="edu-card-top">
               <div class="edu-icon-ring" aria-hidden="true">
-                <!-- Minimalist Atom / Science SVG -->
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                   <circle cx="12" cy="12" r="2.2"></circle>
                   <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(30 12 12)"></ellipse>
@@ -1664,18 +1579,17 @@
               </div>
               <span class="edu-ordinal">01</span>
             </div>
-            <h3 class="edu-title">स्नातक – B.Sc. (PCB)</h3>
-            <p class="edu-subtitle">Physics, Chemistry &amp; Biology</p>
+            <h3 class="edu-title">स्नातक – B.Sc. (Physics, Chemistry and Biology – PCB)</h3>
+            <p class="edu-subtitle">Bachelor of Science (PCB)</p>
             <p class="edu-desc">
-              भौतिकी, रसायन विज्ञान एवं जीव विज्ञान के विधिवत अध्ययन के माध्यम से वैज्ञानिक दृष्टिकोण, विश्लेषणात्मक चिंतन और विषयगत सुदृढ़ता का विकास।
+              भौतिकी, रसायन विज्ञान और जीव विज्ञान के विधिवत अध्ययन के माध्यम से वैज्ञानिक दृष्टिकोण, तार्किक विश्लेषण और विषयगत स्पष्टता का निर्माण।
             </p>
           </article>
 
-          <!-- Qualification 2: M.Sc. (Hindi) -->
+          <!-- 2. स्नातकोत्तर – M.A. (Hindi) -->
           <article class="edu-card reveal reveal-delay-2">
             <div class="edu-card-top">
               <div class="edu-icon-ring" aria-hidden="true">
-                <!-- Minimalist Book / Quill SVG -->
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
                   <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
@@ -1685,18 +1599,17 @@
               </div>
               <span class="edu-ordinal">02</span>
             </div>
-            <h3 class="edu-title">स्नातकोत्तर – M.Sc. (Hindi)</h3>
-            <p class="edu-subtitle">Post Graduation in Hindi</p>
+            <h3 class="edu-title">स्नातकोत्तर – M.A. (Hindi)</h3>
+            <p class="edu-subtitle">Master’s Degree in Hindi</p>
             <p class="edu-desc">
-              हिंदी भाषा, साहित्यिक संवेदनशीलता और सुस्पष्ट अभिव्यक्ति पर गहन अधिकार, जो विद्यार्थियों के साथ प्रभावी और आत्मीय संवाद का आधार बनता है।
+              हिंदी भाषा, साहित्यिक संवेदना और सुस्पष्ट अभिव्यक्ति पर गहन अधिकार, जो विद्यार्थियों के साथ प्रभावी एवं आत्मीय संवाद को सशक्त बनाता है।
             </p>
           </article>
 
-          <!-- Qualification 3: M.Sc. (Geography) -->
+          <!-- 3. स्नातकोत्तर – M.Sc. (Geography) -->
           <article class="edu-card reveal reveal-delay-3">
             <div class="edu-card-top">
               <div class="edu-icon-ring" aria-hidden="true">
-                <!-- Minimalist Globe SVG -->
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                   <circle cx="12" cy="12" r="9"></circle>
                   <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -1707,17 +1620,16 @@
               <span class="edu-ordinal">03</span>
             </div>
             <h3 class="edu-title">स्नातकोत्तर – M.Sc. (Geography)</h3>
-            <p class="edu-subtitle">Post Graduation in Geography</p>
+            <p class="edu-subtitle">Master’s Degree in Geography</p>
             <p class="edu-desc">
-              भूगोल के उच्च अध्ययन के माध्यम से प्राकृतिक परिवेश, पर्यावरणीय संतुलन तथा भौगोलिक और सामाजिक अंतर्संबंधों की व्यापक समझ।
+              भूगोल के उच्च अध्ययन के माध्यम से प्राकृतिक परिवेश, पर्यावरणीय संतुलन तथा भौगोलिक और मानवीय अंतर्संबंधों की व्यापक समझ।
             </p>
           </article>
 
-          <!-- Qualification 4: B.Ed. -->
+          <!-- 4. शिक्षा स्नातक – B.Ed. -->
           <article class="edu-card reveal reveal-delay-4">
             <div class="edu-card-top">
               <div class="edu-icon-ring" aria-hidden="true">
-                <!-- Minimalist Mortarboard / Education SVG -->
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M22 10L12 5 2 10l10 5 10-5z"></path>
                   <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"></path>
@@ -1726,10 +1638,10 @@
               </div>
               <span class="edu-ordinal">04</span>
             </div>
-            <h3 class="edu-title">शिक्षा स्नातक – B.Ed.</h3>
+            <h3 class="edu-title">शिक्षा स्नातक – B.Ed. (Bachelor of Education)</h3>
             <p class="edu-subtitle">Bachelor of Education</p>
             <p class="edu-desc">
-              औपचारिक शिक्षण-शास्त्र, शिक्षा मनोविज्ञान और प्रभावी कक्षा-कक्ष शिक्षण विधियों का सुव्यवस्थित प्रशिक्षण, जो विद्यार्थी-केंद्रित अध्यापन को दिशा देता है।
+              औपचारिक शिक्षण-शास्त्र, शिक्षा मनोविज्ञान और प्रभावी कक्षा-कक्ष अध्यापन विधियों का सुव्यवस्थित प्रशिक्षण, जो विद्यार्थी-केंद्रित शिक्षण को दिशा देता है।
             </p>
           </article>
         </div>
@@ -1740,7 +1652,7 @@
     <section id="experience" class="experience-section section-pad" aria-labelledby="experience-heading">
       <div class="container">
         <div class="section-header-block reveal">
-          <div class="eyebrow">03 — व्यावसायिक परिचय</div>
+          <div class="eyebrow">03 &bull; <span class="eyebrow-hi">व्यावसायिक परिचय</span></div>
           <h2 id="experience-heading" class="section-heading">
             Experience <span class="hindi-bracket">(शिक्षण अनुभव)</span>
           </h2>
@@ -1748,11 +1660,10 @@
 
         <div class="exp-feature-card reveal reveal-delay-1">
           <div class="exp-grid">
-            <!-- Left: 22+ Years & Public Education Service -->
             <div class="exp-years-block">
               <div class="exp-number-row">
                 <span class="exp-big-num">22+</span>
-                <span class="exp-years-label">वर्षों का शिक्षण अनुभव</span>
+                <span class="exp-years-label">वर्षों का समृद्ध शिक्षण अनुभव</span>
               </div>
 
               <div class="exp-subhead">
@@ -1760,23 +1671,19 @@
                   <circle cx="12" cy="12" r="9"></circle>
                   <polyline points="12 7 12 12 15.5 14"></polyline>
                 </svg>
-                <span>राजकीय शिक्षा सेवा में योगदान</span>
+                <span>राजस्थान राजकीय शिक्षा सेवा में निरंतर योगदान</span>
               </div>
 
               <p class="exp-prose">
-                राजस्थान की राजकीय शिक्षा सेवा में बाईस से अधिक वर्षों के निरंतर अध्यापन के दौरान अनेक पीढ़ियों के विद्यार्थियों का शैक्षणिक एवं नैतिक मार्गदर्शन करने का अवसर प्राप्त हुआ है। निष्ठा, समयबद्धता, विषयगत स्पष्टता और अनुशासन के साथ सार्वजनिक शिक्षा को सुदृढ़ करना सदैव मेरी प्राथमिकता रही है।
+                राजस्थान राजकीय शिक्षा सेवा में बाईस से अधिक वर्षों से निरंतर कार्यरत रहते हुए विद्यार्थियों के शैक्षणिक उन्नयन, अनुशासन और बौद्धिक विकास के प्रति समर्पित योगदान दिया है। विषयगत स्पष्टता, समयबद्धता और संवेदनशील मार्गदर्शन के माध्यम से सार्वजनिक शिक्षा को सुदृढ़ करना सदैव मेरा प्रमुख ध्येय रहा है।
               </p>
             </div>
 
-            <!-- Right: Current Institutional Posting -->
-            <div class="institution-panel" aria-label="वर्तमान संस्थान का विवरण">
-              <div class="inst-badge">
-                <span>वर्तमान संस्थान</span>
-              </div>
+            <div class="institution-panel" aria-label="वर्तमान पदस्थापन विवरण">
+              <div class="inst-badge">वर्तमान पदस्थापन</div>
 
               <div class="inst-row">
                 <div class="inst-icon" aria-hidden="true">
-                  <!-- Institutional Building / Pillar Icon -->
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M3 21h18"></path>
                     <path d="M5 21V7l7-4 7 4v14"></path>
@@ -1784,7 +1691,7 @@
                   </svg>
                 </div>
                 <div>
-                  <div class="inst-label">विद्यालय</div>
+                  <div class="inst-label">संस्थान</div>
                   <div class="inst-value-hi">राजकीय उच्च माध्यमिक विद्यालय, त्रिवेणी चौक, हिण्डोली</div>
                   <div class="inst-value-en">Government Senior Secondary School, Triveni Chowk, Hindoli</div>
                 </div>
@@ -1792,7 +1699,6 @@
 
               <div class="inst-row">
                 <div class="inst-icon" aria-hidden="true">
-                  <!-- Designation Icon -->
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
                     <circle cx="12" cy="7" r="4"></circle>
@@ -1807,16 +1713,15 @@
 
               <div class="inst-row">
                 <div class="inst-icon" aria-hidden="true">
-                  <!-- Location Pin Icon -->
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                     <circle cx="12" cy="10" r="3"></circle>
                   </svg>
                 </div>
                 <div>
-                  <div class="inst-label">स्थान</div>
-                  <div class="inst-value-hi">जिला — बूंदी, राजस्थान, भारत</div>
-                  <div class="inst-value-en">Bundi, Rajasthan, India</div>
+                  <div class="inst-label">जिला एवं राज्य</div>
+                  <div class="inst-value-hi">जिला बूंदी, राजस्थान</div>
+                  <div class="inst-value-en">District Bundi, Rajasthan, India</div>
                 </div>
               </div>
             </div>
@@ -1829,21 +1734,19 @@
     <section id="philosophy" class="philosophy-section section-pad" aria-labelledby="philosophy-heading">
       <div class="container">
         <div class="section-header-block reveal">
-          <div class="eyebrow">04 — विचार एवं दृष्टिकोण</div>
+          <div class="eyebrow">04 &bull; <span class="eyebrow-hi">शिक्षण दर्शन</span></div>
           <h2 id="philosophy-heading" class="section-heading">
             My Philosophy <span class="hindi-bracket">(मेरा शिक्षण दर्शन)</span>
           </h2>
         </div>
 
-        <!-- Centered Editorial Quote -->
         <blockquote class="philosophy-quote-box reveal">
           <span class="quote-mark" aria-hidden="true">&ldquo;</span>
           <p class="philosophy-quote-text">
-            शिक्षण का वास्तविक उद्देश्य केवल पाठ्यपुस्तकों की जानकारी पहुँचाना नहीं है, बल्कि विद्यार्थी के भीतर स्पष्ट सोच, संवेदनशीलता और स्वयं सीखने की आजीवन क्षमता जागृत करना है।
+            सार्थक शिक्षण का उद्देश्य केवल पाठ्यक्रम पूर्ण कराना नहीं, अपितु विद्यार्थी के भीतर जिज्ञासा, विवेक और आजीवन सीखने की स्वाभाविक प्रवृत्ति जाग्रत करना है।
           </p>
         </blockquote>
 
-        <!-- 4 Core Philosophical Pillars -->
         <div class="pillars-grid">
           <article class="pillar-card reveal reveal-delay-1">
             <div class="pillar-header">
@@ -1851,7 +1754,7 @@
               <h3 class="pillar-title">शिक्षा का महत्व</h3>
             </div>
             <p class="pillar-text">
-              शिक्षा व्यक्ति को केवल परीक्षाओं के लिए नहीं, बल्कि जीवन की वास्तविक चुनौतियों के लिए तैयार करती है। सार्थक शिक्षा विचारों में स्पष्टता, स्वावलंबन और समाज के प्रति उत्तरदायित्व की भावना विकसित करती है।
+              शिक्षा व्यक्ति को केवल परीक्षाओं के लिए नहीं, बल्कि जीवन की वास्तविक जिम्मेदारियों के लिए तैयार करती है। यह विचारों में स्पष्टता, आत्मनिर्भरता और समाज के प्रति कर्तव्यबोध विकसित करने का सबसे सशक्त आधार है।
             </p>
           </article>
 
@@ -1861,7 +1764,7 @@
               <h3 class="pillar-title">ज्ञान के साथ संस्कार</h3>
             </div>
             <p class="pillar-text">
-              बौद्धिक दक्षता तभी सार्थक होती है जब उसके साथ विनम्रता, सहानुभूति और मानवीय मूल्यों का समन्वय हो। ज्ञान और संस्कार का संतुलन ही एक संवेदनशील और संतुलित व्यक्तित्व का निर्माण करता है।
+              बौद्धिक ज्ञान तभी पूर्णता प्राप्त करता है जब उसके साथ विनम्रता, सहानुभूति और मानवीय मूल्यों का समन्वय हो। ज्ञान और संस्कार का संतुलन ही एक संवेदनशील और संतुलित व्यक्तित्व का निर्माण करता है।
             </p>
           </article>
 
@@ -1871,17 +1774,17 @@
               <h3 class="pillar-title">जिज्ञासा और आत्मविश्वास</h3>
             </div>
             <p class="pillar-text">
-              प्रत्येक विद्यार्थी की सीखने की गति और शैली भिन्न होती है। विद्यार्थियों को प्रश्न पूछने, स्वतंत्र रूप से विचार करने और अपनी क्षमताओं पर शांत विश्वास रखने के लिए प्रोत्साहित करना एक शिक्षक का प्रमुख दायित्व है।
+              प्रत्येक विद्यार्थी की सीखने की गति और क्षमता अद्वितीय होती है। विद्यार्थियों को प्रश्न पूछने, स्वतंत्र रूप से चिंतन करने और अपनी क्षमताओं पर शांत आत्मविश्वास रखने के लिए प्रेरित करना एक शिक्षक का प्रमुख दायित्व है।
             </p>
           </article>
 
           <article class="pillar-card reveal reveal-delay-4">
             <div class="pillar-header">
               <span class="pillar-num">०४</span>
-              <h3 class="pillar-title">अनुशासन, नैतिक मूल्य एवं निरंतर सीखना</h3>
+              <h3 class="pillar-title">अनुशासन, नैतिक मूल्य और निरंतर सीखना</h3>
             </div>
             <p class="pillar-text">
-              स्व-अनुशासन और ईमानदारी किसी भी प्रगति की आधारशिला हैं। एक अच्छा शिक्षक स्वयं भी आजीवन विद्यार्थी बना रहता है, ताकि वह अपने आचरण और अध्ययनशीलता से विद्यार्थियों को निरंतर सीखने की प्रेरणा दे सके।
+              स्व-अनुशासन और ईमानदारी किसी भी स्थायी प्रगति की नींव हैं। एक समर्पित शिक्षक स्वयं भी आजीवन विद्यार्थी बना रहता है, ताकि वह अपने अध्ययनशील आचरण से विद्यार्थियों को निरंतर सीखने की प्रेरणा दे सके।
             </p>
           </article>
         </div>
@@ -1896,7 +1799,6 @@
   <footer class="site-footer" aria-label="समापन">
     <div class="container">
       <div class="footer-center">
-        <!-- Subtle Geometric Ornament -->
         <div class="footer-ornament" aria-hidden="true">
           <span></span>
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -1909,7 +1811,7 @@
         <p class="footer-meta">राजकीय वरिष्ठ अध्यापक &bull; बूंदी, राजस्थान</p>
 
         <p class="footer-quote">
-          “सच्ची शिक्षा वही है जो ज्ञान के साथ विवेक, विनम्रता और आजीवन सीखने की प्रेरणा दे।”
+          “शिक्षा केवल ज्ञान का संचय नहीं, अपितु चरित्र और विवेक के निर्माण की आधारशिला है।”
         </p>
 
         <div class="footer-bottom">
@@ -1930,32 +1832,19 @@
     (function () {
       'use strict';
 
-      /* ----------------------------------------------------------------------
-         1. Transparent PNG Portrait Graceful Fallback Handler
-         ---------------------------------------------------------------------- */
+      /* 1. Portrait Error Handler (shows centered SLM monogram if portrait.png is missing) */
       const portraitImg = document.getElementById('hero-portrait');
-      const portraitFallback = document.getElementById('portrait-fallback');
-
-      function showPortraitFallback() {
-        if (portraitImg) {
-          portraitImg.style.display = 'none';
-        }
-        if (portraitFallback) {
-          portraitFallback.classList.add('visible');
-        }
-      }
 
       if (portraitImg) {
-        portraitImg.addEventListener('error', showPortraitFallback);
-        // Handle case where image already failed before script executed
+        portraitImg.addEventListener('error', function () {
+          portraitImg.style.display = 'none';
+        });
         if (portraitImg.complete && portraitImg.naturalWidth === 0) {
-          showPortraitFallback();
+          portraitImg.style.display = 'none';
         }
       }
 
-      /* ----------------------------------------------------------------------
-         2. Scroll Progress Indicator & Header Elevation
-         ---------------------------------------------------------------------- */
+      /* 2. Top Scroll Progress Bar & Header Elevation */
       const progressBar = document.getElementById('scroll-progress');
       const siteHeader = document.getElementById('site-header');
 
@@ -1975,9 +1864,7 @@
       window.addEventListener('scroll', updateScrollUI, { passive: true });
       updateScrollUI();
 
-      /* ----------------------------------------------------------------------
-         3. Mobile Drawer Navigation
-         ---------------------------------------------------------------------- */
+      /* 3. Mobile Drawer Navigation */
       const menuToggle = document.getElementById('menu-toggle');
       const mobileDrawer = document.getElementById('mobile-drawer');
       const mobileLinks = document.querySelectorAll('.mobile-nav-link');
@@ -1993,8 +1880,8 @@
 
       if (menuToggle) {
         menuToggle.addEventListener('click', function () {
-          const isCurrentlyOpen = menuToggle.getAttribute('aria-expanded') === 'true';
-          setMenuState(!isCurrentlyOpen);
+          const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+          setMenuState(!isOpen);
         });
       }
 
@@ -2011,9 +1898,7 @@
         }
       });
 
-      /* ----------------------------------------------------------------------
-         4. Active Section Highlighting via IntersectionObserver
-         ---------------------------------------------------------------------- */
+      /* 4. Active Section Highlighting */
       const sections = document.querySelectorAll('main section[id]');
       const allNavLinks = document.querySelectorAll('.nav-link, .mobile-nav-link');
 
@@ -2040,9 +1925,7 @@
         });
       }
 
-      /* ----------------------------------------------------------------------
-         5. Subtle Scroll Reveal Animations
-         ---------------------------------------------------------------------- */
+      /* 5. Subtle Fade-Up Scroll Reveal Animations */
       const revealElements = document.querySelectorAll('.reveal');
       const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
